@@ -1,0 +1,17 @@
+body { font-family: Arial, sans-serif; background:#f7f7f7; color:#222 }
+.container { max-width:480px; margin:40px auto; padding:20px }
+header h1 { margin:0 0 20px 0; font-size:22px }
+.form { background:#fff; padding:20px; border-radius:6px; box-shadow:0 1px 3px rgba(0,0,0,.08) }
+.form label { display:block; margin:8px 0 }
+.form input { width:100%; padding:8px; margin-top:4px; box-sizing:border-box }
+.actions { display:flex; gap:10px; margin-top:12px }
+.button, .link, button[type=submit] { display:inline-block; padding:8px 12px; text-decoration:none; border-radius:4px }
+.button, button[type=submit] { background:#007bff; color:#fff; border:none }
+.link { color:#007bff }
+.card { background:#fff; padding:20px; border-radius:6px }
+.messages { list-style:none; padding:0; margin:0 0 12px 0 }
+.msg { padding:8px 10px; border-radius:4px; margin-bottom:6px }
+.msg.success { background:#d4edda; color:#155724 }
+.msg.info { background:#d1ecf1; color:#0c5460 }
+.msg.warning { background:#fff3cd; color:#856404 }
+.msg.danger { background:#f8d7da; color:#721c24 }
